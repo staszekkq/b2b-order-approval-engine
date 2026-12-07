@@ -1,0 +1,17 @@
+{
+  "name": "b2b-order-approval-engine",
+  "version": "1.0.0",
+  "description": "B2B order approval workflow engine built with Spec-Driven Development and AI agents",
+  "main": "dist/approvalEngine.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
